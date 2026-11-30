@@ -1,0 +1,19 @@
+{
+    "name":  "NORCOM Optimize",
+    "version":  "2.1.0",
+    "released":  "2026-11-30",
+    "page":  "https://github.com/Jefftey97/norcom-optimize-releases/releases/tag/v2.1.0",
+    "notes":  "NORCOM Optimize 2.1.0\n- New: proper Windows installer (NorcomOptimize-Setup-2.1.0.exe). Installs for your account only, no admin needed. Start menu shortcut, optional Desktop shortcut, shows up in Settings \u003e Apps with a working Uninstall, keeps your settings when you upgrade.\n- New: update checker. Checks at most once a day (turn it off on the Health tab) or when you press \"Check for updates\". Shows what\u0027s new, downloads the update, checks its SHA-256 fingerprint, and only installs when you click. Never installs silently.\n- New app icon (the neon N) on the exe, window, taskbar and tray.\n- Portable copy can update itself in place (old exe kept as .old).",
+    "installer":  {
+                      "url":  "https://github.com/Jefftey97/norcom-optimize-releases/releases/download/v2.1.0/NorcomOptimize-Setup-2.1.0.exe",
+                      "file":  "NorcomOptimize-Setup-2.1.0.exe",
+                      "size":  656384,
+                      "sha256":  "0945beb829196ab66f2d9d49e538875bd744fd11da2a9ab89158c3dacc2b9892"
+                  },
+    "portable":  {
+                     "url":  "https://github.com/Jefftey97/norcom-optimize-releases/releases/download/v2.1.0/NorcomOptimize-Portable-2.1.0.zip",
+                     "file":  "NorcomOptimize-Portable-2.1.0.zip",
+                     "size":  108917,
+                     "sha256":  "7150dae78a7ded400a214b4f90391ae2a8878953459076be5532e8f443847d0c"
+                 }
+}
