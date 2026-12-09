@@ -1,6 +1,6 @@
 # NORCOM Optimize - downloads
 
-**NORCOM Optimize** is a small Windows app that frees up RAM before you play. It's built for Project Zomboid players and also handles Minecraft and Tarkov.
+**NORCOM Optimize** is a free game booster for Windows. It finds your games on every drive (Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net, Riot and more), boosts them automatically while you play, and keeps your RAM in good shape. It also has extras for Project Zomboid, Minecraft and Tarkov.
 
 This repository only holds **release downloads** and the update manifest (`latest.json`). The source code is kept private.
 

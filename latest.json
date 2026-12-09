@@ -1,19 +1,19 @@
 {
-    "name":  "NORCOM Optimize",
-    "version":  "2.1.0",
-    "released":  "2026-11-30",
-    "page":  "https://github.com/Jefftey97/norcom-optimize-releases/releases/tag/v2.1.0",
-    "notes":  "NORCOM Optimize 2.1.0\n- New: proper Windows installer (NorcomOptimize-Setup-2.1.0.exe). Installs for your account only, no admin needed. Start menu shortcut, optional Desktop shortcut, shows up in Settings \u003e Apps with a working Uninstall, keeps your settings when you upgrade.\n- New: update checker. Checks at most once a day (turn it off on the Health tab) or when you press \"Check for updates\". Shows what\u0027s new, downloads the update, checks its SHA-256 fingerprint, and only installs when you click. Never installs silently.\n- New app icon (the neon N) on the exe, window, taskbar and tray.\n- Portable copy can update itself in place (old exe kept as .old).",
-    "installer":  {
-                      "url":  "https://github.com/Jefftey97/norcom-optimize-releases/releases/download/v2.1.0/NorcomOptimize-Setup-2.1.0.exe",
-                      "file":  "NorcomOptimize-Setup-2.1.0.exe",
-                      "size":  656384,
-                      "sha256":  "0945beb829196ab66f2d9d49e538875bd744fd11da2a9ab89158c3dacc2b9892"
-                  },
-    "portable":  {
-                     "url":  "https://github.com/Jefftey97/norcom-optimize-releases/releases/download/v2.1.0/NorcomOptimize-Portable-2.1.0.zip",
-                     "file":  "NorcomOptimize-Portable-2.1.0.zip",
-                     "size":  108917,
-                     "sha256":  "7150dae78a7ded400a214b4f90391ae2a8878953459076be5532e8f443847d0c"
-                 }
+  "name": "NORCOM Optimize",
+  "version": "3.5.0",
+  "released": "2026-12-09",
+  "page": "https://github.com/Jefftey97/norcom-optimize-releases/releases/tag/v3.5.0",
+  "notes": "NORCOM Optimize 3.5.0\n\nAll-new look\n- Redesigned from the ground up: glass cards with soft neon light, a cyan-violet-magenta accent, glowing gradient buttons,\n  rounded check boxes and a sidebar with icons.\n- Overview: live RAM ring gauge that animates as memory changes.\n- Game Mode: a boost status panel with a lightning orb that pulses while a game is being boosted.\n- Memory: live graph with a glowing filled RAM line, and the cleaner and startup settings in their own cards.\n- Dark scroll bars and lists with striped rows everywhere. High Contrast mode still uses Windows colors.\n\nGame booster for any game (from 3.4)\n- Auto-boost: when any game from the Games Library starts, Optimize switches Balanced/Power saver to High performance\n  and raises the game to Above normal priority, then undoes both when the game closes. No per-game setup.\n  Launchers, Wallpaper Engine, SteamVR, dedicated servers, Java and helper programs are never boosted.\n- Games are found on every drive: Steam, Epic, GOG, Xbox and standalone folders (from 3.3), plus games that the\n  EA app, Ubisoft Connect, Battle.net, Riot, Rockstar, Amazon Games and GOG Galaxy registered with Windows.\n- The game list is remembered and refreshed quietly once a day, also when the app lives in the tray.\n- Start with Windows (per-user, no admin) so boosting is hands-free. Turn it off on the Memory page.\n\nRAM cleaning\n- Fixed: the cleaner judged \"available\" RAM, which already includes the standby cache, so purging never helped\n  and it could repeat every few seconds. It now uses truly free RAM (available minus standby), like ISLC:\n  clean when free RAM is under 1 GB (8 GB PCs), 2 GB (16 GB) or 4 GB (32 GB+) and the standby cache is at least 1 GB,\n  after 8 s of sustained low memory and at most once every 2 minutes.\n- No more 3-clean limit per session.\n\nProject Zomboid\n- Fixed: Undo copied back an old whole-file backup, which removed launch lines added later (ZombieBuddy, -javaagent\n  mods, the NORCOM launcher's memory setting). Undo now changes only -Xmx back and keeps everything else.\n\nIncludes the unreleased 3.0-3.3 work: sidebar layout, Games Library, Host & Play, Frame Times, dark theme.",
+  "installer": {
+    "url": "https://github.com/Jefftey97/norcom-optimize-releases/releases/download/v3.5.0/NorcomOptimize-Setup-3.5.0.exe",
+    "file": "NorcomOptimize-Setup-3.5.0.exe",
+    "size": 836096,
+    "sha256": "371a8db77baa7e55d02b9b7d3d8ce5374200558726e9e33f5d1dbeaaa4df0df8"
+  },
+  "portable": {
+    "url": "https://github.com/Jefftey97/norcom-optimize-releases/releases/download/v3.5.0/NorcomOptimize-Portable-3.5.0.zip",
+    "file": "NorcomOptimize-Portable-3.5.0.zip",
+    "size": 172478,
+    "sha256": "5ea34a581175bf9d9de08e27ba441975ca8fbdceadc40d62439450b4d18a550a"
+  }
 }
