@@ -1,19 +1,13 @@
 {
   "name": "NORCOM Optimize",
-  "version": "3.5.0",
-  "released": "2026-12-09",
-  "page": "https://github.com/Jefftey97/norcom-optimize-releases/releases/tag/v3.5.0",
-  "notes": "NORCOM Optimize 3.5.0\n\nAll-new look\n- Redesigned from the ground up: glass cards with soft neon light, a cyan-violet-magenta accent, glowing gradient buttons,\n  rounded check boxes and a sidebar with icons.\n- Overview: live RAM ring gauge that animates as memory changes.\n- Game Mode: a boost status panel with a lightning orb that pulses while a game is being boosted.\n- Memory: live graph with a glowing filled RAM line, and the cleaner and startup settings in their own cards.\n- Dark scroll bars and lists with striped rows everywhere. High Contrast mode still uses Windows colors.\n\nGame booster for any game (from 3.4)\n- Auto-boost: when any game from the Games Library starts, Optimize switches Balanced/Power saver to High performance\n  and raises the game to Above normal priority, then undoes both when the game closes. No per-game setup.\n  Launchers, Wallpaper Engine, SteamVR, dedicated servers, Java and helper programs are never boosted.\n- Games are found on every drive: Steam, Epic, GOG, Xbox and standalone folders (from 3.3), plus games that the\n  EA app, Ubisoft Connect, Battle.net, Riot, Rockstar, Amazon Games and GOG Galaxy registered with Windows.\n- The game list is remembered and refreshed quietly once a day, also when the app lives in the tray.\n- Start with Windows (per-user, no admin) so boosting is hands-free. Turn it off on the Memory page.\n\nRAM cleaning\n- Fixed: the cleaner judged \"available\" RAM, which already includes the standby cache, so purging never helped\n  and it could repeat every few seconds. It now uses truly free RAM (available minus standby), like ISLC:\n  clean when free RAM is under 1 GB (8 GB PCs), 2 GB (16 GB) or 4 GB (32 GB+) and the standby cache is at least 1 GB,\n  after 8 s of sustained low memory and at most once every 2 minutes.\n- No more 3-clean limit per session.\n\nProject Zomboid\n- Fixed: Undo copied back an old whole-file backup, which removed launch lines added later (ZombieBuddy, -javaagent\n  mods, the NORCOM launcher's memory setting). Undo now changes only -Xmx back and keeps everything else.\n\nIncludes the unreleased 3.0-3.3 work: sidebar layout, Games Library, Host & Play, Frame Times, dark theme.",
+  "version": "3.9.0",
+  "released": "2026-12-17",
+  "page": "https://github.com/Jefftey97/norcom-optimize-releases/releases/tag/v3.9.0",
+  "notes": "NORCOM Optimize 3.9.0\n\n- Galaxy theme: new animated galaxy art, with optional motion and sound. Both pause during Game Mode and can be turned off.\n- Smarter auto-boost: any game in your library gets the performance power plan and higher priority while it runs, and everything goes back when it closes. Launchers, Wallpaper Engine and servers are never boosted.\n- Low-impact mode for games that don't like being tweaked (used for Tarkov).\n- Safer RAM cleaning: clears the standby cache only when Windows reports sustained low memory, once per low-memory spell, and never during Game Mode.\n- Better Games Library: pin favourites, filter and search, and scan a specific folder if a game is missing.\n- Host &amp; Play: measure CPU and RAM while playing and hosting a server.\n- Frame Times: compare two PresentMon captures.\n- Safer settings: a damaged config file is backed up instead of overwritten.",
   "installer": {
-    "url": "https://github.com/Jefftey97/norcom-optimize-releases/releases/download/v3.5.0/NorcomOptimize-Setup-3.5.0.exe",
-    "file": "NorcomOptimize-Setup-3.5.0.exe",
-    "size": 836096,
-    "sha256": "371a8db77baa7e55d02b9b7d3d8ce5374200558726e9e33f5d1dbeaaa4df0df8"
-  },
-  "portable": {
-    "url": "https://github.com/Jefftey97/norcom-optimize-releases/releases/download/v3.5.0/NorcomOptimize-Portable-3.5.0.zip",
-    "file": "NorcomOptimize-Portable-3.5.0.zip",
-    "size": 172478,
-    "sha256": "5ea34a581175bf9d9de08e27ba441975ca8fbdceadc40d62439450b4d18a550a"
+    "url": "https://github.com/Jefftey97/norcom-optimize-releases/releases/download/v3.9.0/NorcomOptimize-Setup-3.9.0.exe",
+    "file": "NorcomOptimize-Setup-3.9.0.exe",
+    "size": 1318912,
+    "sha256": "e30d892d44421a7dd24028e48878da7805c2e667b35809a917c770ae87211c46"
   }
 }
